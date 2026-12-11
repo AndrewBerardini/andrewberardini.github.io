@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>How to See a Sunset</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+:root {
+  --bg: #f2f0f5; --surface: #fbfafd; --fg: #1c1a29; --muted: #5d5970; --rule: #d9d5e2; --accent: #b5410f;
+  --dusk-1: #2b2a55; --dusk-2: #7a3f6e; --dusk-3: #d0603a; --dusk-4: #f1b45a;
+  --display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --body: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --bg: #15141f; --surface: #1d1c2a; --fg: #ebe8f3; --muted: #a29eb6; --rule: #34324a; --accent: #f08a52; color-scheme: dark; }
+}
+:root[data-theme="dark"] { --bg: #15141f; --surface: #1d1c2a; --fg: #ebe8f3; --muted: #a29eb6; --rule: #34324a; --accent: #f08a52; color-scheme: dark; }
+* { box-sizing: border-box; }
+html, body { margin: 0; }
+body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.55; min-height: 100vh; display: flex; flex-direction: column; }
+.sky { height: min(42vh, 360px); background: linear-gradient(180deg, var(--dusk-1) 0%, var(--dusk-2) 45%, var(--dusk-3) 78%, var(--dusk-4) 100%); }
+.wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 40px 16px 56px; flex: 1; }
+.eyebrow { font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+h1 { font-family: var(--display); font-weight: 400; font-size: clamp(40px, 8vw, 68px); line-height: 1.02; margin: 0 0 14px; text-wrap: balance; }
+.by { margin: 0 0 36px; color: var(--muted); }
+.links { display: grid; gap: 14px; }
+a.card { display: grid; gap: 6px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--rule); border-radius: 8px; color: inherit; text-decoration: none; }
+a.card:hover { border-color: var(--accent); }
+a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.kind { font-family: var(--mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+.name { font-family: var(--display); font-size: 26px; line-height: 1.15; }
+.what { color: var(--muted); max-width: 60ch; }
+footer { font-family: var(--mono); font-size: 12px; color: var(--muted); padding: 0 16px 28px; max-width: 760px; margin: 0 auto; width: 100%; }
+</style>
+<script data-goatcounter="https://andrewberardini.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<div class="sky" aria-hidden="true"></div>
+<main class="wrap">
+  <p class="eyebrow">DPhil research · Ruskin School of Art, University of Oxford</p>
+  <h1>How to See a Sunset</h1>
+  <p class="by">Andrew Berardini</p>
+  <nav class="links" aria-label="Research materials">
+    <a class="card" href="catalogue/">
+      <span class="kind">Research checklist</span>
+      <span class="name">The Sunset Catalogue</span>
+      <span class="what">Artworks with the setting sun as subject, across the history of art with a focus on contemporary art. Each entry is checked against a museum record or critical source and ranked in three tiers. A working document, updated as the research goes on.</span>
+    </a>
+    <a class="card" href="https://docs.google.com/presentation/d/1W_rQpSOkKflFtRXO0n7eyRZiNGQD58pDd_i4VDy4j9M/edit?usp=sharing" target="_blank" rel="noopener">
+      <span class="kind">Presentation ↗</span>
+      <span class="name">How to See a Sunset</span>
+      <span class="what">Slides for the Ruskin School of Art, on Google Slides.</span>
+    </a>
+    <a class="card" href="https://drive.google.com/drive/folders/1TM5pn_C-W3byv0LY8OPqgZ14jeS_J32s?usp=sharing" target="_blank" rel="noopener">
+      <span class="kind">Writings ↗</span>
+      <span class="name">Sunset Researchings</span>
+      <span class="what">Essays, stories, various writings and remainders about sunsets, on Google Drive.</span>
+    </a>
+  </nav>
+</main>
+<footer>Updated 14 November 2026</footer>
+</body>
+</html>
