@@ -133,7 +133,7 @@ article.show-page>*,.show-page .body>*{min-width:0}
 .etile .ec:hover{border-color:var(--ink)}
 .etile .et{font-family:Newsreader,Georgia,serif;font-size:18px;line-height:1.25;margin-top:4px}
 .etile .et:hover{color:var(--rust)}
-.book .cover{display:grid;gap:12px;align-content:start;justify-items:start;color:var(--ink)}
+.book .cover{display:grid;gap:12px;align-content:start;justify-items:center;width:100%;max-width:360px;color:var(--ink)}
 .buy{color:var(--rust)}
 .book .cover:hover .buy,.etile .buy:hover{text-decoration:underline;text-underline-offset:3px}
 .etile .et{color:var(--ink)}
