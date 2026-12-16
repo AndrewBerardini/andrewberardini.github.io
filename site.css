@@ -206,7 +206,8 @@ article.essay:not(.show-page)>.ess-foot .next .t{font-size:21px;line-height:1.25
 @media (max-width:600px){.six .tile,.grid28.tiles .tile{aspect-ratio:auto;gap:40px;padding:24px 22px 20px}}
 /* exhibitions: selected row */
 .shows.selected{margin-bottom:56px}
-.intro{padding:clamp(40px,6vw,72px) 0 0}
-.intro .lead{margin:0;max-width:40ch;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(24px,2.6vw,32px);line-height:1.35}
-.intro + .hero{padding-top:clamp(36px,5vw,64px)}
 .home-shows{padding-bottom:clamp(64px,9vw,112px)}
+.home-shows{gap:28px}
+.home-shows .show{background:none;border:0}
+.home-shows .show img{aspect-ratio:4/3;object-fit:cover}
+.home-shows .show .d{padding:14px 0 0;gap:6px}
