@@ -96,7 +96,7 @@ figcaption{font-size:11px;line-height:1.45;letter-spacing:.01em;color:#6e6a62;ma
 .book p{margin:0;font-family:Newsreader,Georgia,serif;font-size:20px;line-height:1.5}
 .shows{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
 .show{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line)}
-.show img{width:100%;aspect-ratio:4/3;background:#ece6da;display:block}
+.show img{width:100%;height:auto;aspect-ratio:4/3;background:#ece6da;display:block}
 .show .ph{aspect-ratio:4/3;display:flex;flex-direction:column;justify-content:space-between;padding:22px}
 .show .ph .s{font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:300;font-size:clamp(26px,2.6vw,34px);line-height:1.08;color:#fdf6ea;text-shadow:0 1px 18px rgba(40,20,40,.25)}
 .show .ph .n{font-family:'IBM Plex Mono',monospace;font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:rgba(253,246,234,.8)}
