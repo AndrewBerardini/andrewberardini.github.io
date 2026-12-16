@@ -29,6 +29,7 @@ h1.page{margin:0;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:
 /* home */
 .hero{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px clamp(40px,7vw,96px);align-items:center;padding:clamp(48px,9vw,112px) 0}
 .hero img{width:100%;max-width:480px;aspect-ratio:1/1;object-fit:contain;justify-self:center;display:block}
+.hero-cover{display:block;width:100%;max-width:480px;justify-self:center}
 .hero .txt{display:grid;gap:28px;max-width:46ch}
 .hero h1{margin:0;font-family:Newsreader,Georgia,serif;font-weight:300;font-size:clamp(64px,10vw,128px);line-height:.92;letter-spacing:-.035em}
 .hero p{margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(21px,2vw,25px);line-height:1.4}
