@@ -183,7 +183,7 @@ footer.bottom a.support-link:hover{text-decoration:underline}
 .book-top .blurb{margin:0;font-family:Newsreader,Georgia,serif;font-size:clamp(19px,1.8vw,21px);line-height:1.55}
 .book-cover{margin:0;display:grid;gap:14px;justify-items:center}
 .book-cover img{width:100%;height:auto;max-height:46vh;object-fit:contain;display:block}
-.book-cover .buy{color:var(--rust)}
+.book-cover .buy{color:var(--rust);white-space:nowrap}
 .book-cover .buy:hover{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:700px){.book-top{grid-template-columns:minmax(0,1fr)}.book-cover{max-width:200px;justify-items:start}}
 .show-top{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,400px);gap:32px clamp(32px,5vw,72px);align-items:start}
