@@ -228,3 +228,12 @@ article.essay:not(.show-page)>.ess-foot .next .t{font-size:21px;line-height:1.25
 @media (min-width:800px){.about>div:first-child{position:sticky;top:32px;align-self:start}}
 /* support: on phones the boxes fit their words */
 @media (max-width:600px){.give{min-height:0}}
+/* footer: Support, Instagram and LinkedIn as one small group */
+footer.bottom .foot-links{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+footer.bottom .foot-links a{font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink)}
+footer.bottom .foot-links a.support-link{color:var(--rust)}
+footer.bottom .foot-links a:hover{text-decoration:underline}
+/* about: CV button with the two social links beside it */
+.about-links{padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px}
+.about-links a.mono:not(.btn-line){color:var(--rust);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.about-links a.mono:not(.btn-line):hover{text-decoration:underline}
